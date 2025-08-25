@@ -1,0 +1,48 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Lab Zeta — Projects</title><link rel="stylesheet" href="styles.css"/><script defer src="binary.js"></script></head><body>
+<canvas id="binary-canvas"></canvas>
+<a class="logo-home" href="index.html"><span class="brand">LAB ZETA</span><span class="tagline">Wired differently.</span></a><nav class='top-nav'><a class="nav-link active" href="index.html">Projects</a><a class="nav-link" href="products.html">Products</a><a class="nav-link" href="about.html">About Us</a></nav>
+<main class="container">
+<header class="page-header"><h1 class="title">Projects</h1><p class="subtitle">The build list. Click any project to see more.</p></header>
+
+<div class="spotlight-row">
+  <a href="projects/zeta-boy-console.html">
+    <section class="spotlight">
+      <div class="badge">Current Project</div>
+      <h2 class="spotlight-title">Zeta Boy — Retro Handheld Console</h2>
+      <p>Custom handheld with cartridge vibes and a clean UI. PCB-first design.</p>
+      <img class="spot-img" src="assets/img/console.png" alt="Zeta Boy console"/>
+    </section>
+  </a>
+  <a href="products.html">
+    <section class="spotlight">
+      <div class="badge">Sneak Peek</div>
+      <h2 class="spotlight-title">Zeta Boy — Game</h2>
+      <p>Our first-party game for Zeta Boy. Coming in 2026.</p>
+      <img class="spot-img" src="assets/img/sneakpeek.png" alt="Zeta Boy game sneak peek"/>
+    </section>
+  </a>
+</div>
+
+<section class="projects-grid">
+<a href="projects/home-security.html"><article class="card"><img src="assets/img/home-security.png"/><h3>Home Security Alarm System</h3><p>Pi camera + PIR + door sensor + Telegram snapshots. (ISEF)</p></article></a>
+<a href="projects/mocap-glove.html"><article class="card"><img src="assets/img/mocap-glove.png"/><h3>Human Motion Capture Glove → Robotic Hand</h3><p>Flex sensors controlling a robotic hand in real time.</p></article></a>
+<a href="projects/trash-robot.html"><article class="card"><img src="assets/img/trash-robot.png"/><h3>Autonomous Trash-Collecting Robot</h3><p>6-wheel chassis, CV pickup of litter, docking, optional solar.</p></article></a>
+<a href="projects/cat-laser-turret.html"><article class="card"><img src="assets/img/cat-laser-turret.png"/><h3>Laser Cat Turret (3-Axis)</h3><p>Stepper base + tilt + servo fine aim. Optional tracking.</p></article></a>
+<a href="projects/paper-ball-turret.html"><article class="card"><img src="assets/img/paper-ball-turret.png"/><h3>Paper Ball Defense Turret</h3><p>Ultrasonic tracking + lock-on sequence + launch.</p></article></a>
+<a href="projects/ir-veins.html"><article class="card"><img src="assets/img/ir-veins.png"/><h3>IR Veins Visualizer</h3><p>IR LED burst + camera + OpenCV to map veins.</p></article></a>
+<a href="projects/simon-joystick.html"><article class="card"><img src="assets/img/simon-joystick.png"/><h3>Simon Memory (Joystick)</h3><p>Joystick scroll + press to repeat, buzzer feedback.</p></article></a>
+<a href="projects/zeta-lock-picker.html"><article class="card"><img src="assets/img/zeta-lock-picker.png"/><h3>Zeta Lock Picker</h3><p>Audio cues for combo change/confirm/success/error.</p></article></a>
+<a href="projects/cat-laser-v2.html"><article class="card"><img src="assets/img/cat-laser-v2.png"/><h3>Auto Cat Laser v2</h3><p>Refined kinematics and wiring, quieter motion.</p></article></a>
+</section>
+<footer class="footer">
+<div class="creds">
+<div class="cred"><strong>YouTube:</strong> <a href="https://www.youtube.com/@lab-zeta" target="_blank">@lab-zeta</a></div>
+<div class="cred"><strong>Phone:</strong> 0770 130 0739</div>
+<div class="cred"><strong>Email:</strong> <a href="mailto:labzeta.official@gmail.com">labzeta.official@gmail.com</a></div>
+<div class="cred"><strong>Instagram:</strong> <a href="https://www.instagram.com/lab.zeta" target="_blank">lab.zeta</a></div>
+</div>
+<p>© <span id="year"></span> Lab Zeta. Wired differently.</p>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</footer>
+</main></body></html>
